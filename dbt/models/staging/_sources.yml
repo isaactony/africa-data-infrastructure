@@ -1,0 +1,24 @@
+version: 2
+sources:
+  - name: raw
+    schema: raw
+    tables:
+      - name: peeringdb_fac
+        description: PeeringDB facilities (data centres and colocation sites), downloaded for research under the PeeringDB AUP. Not republished.
+      - name: peeringdb_ix
+        description: PeeringDB internet exchange points.
+      - name: peeringdb_ixlan
+      - name: peeringdb_netixlan
+        description: Networks connected to each exchange, with port speed in Mbps.
+      - name: aws_prices
+        description: AWS Price List bulk files for Amazon S3 and AWS data transfer, one per region.
+      - name: azure_prices
+        description: Azure Retail Prices API rows for a D4s v5 VM, Hot LRS blob storage and bandwidth.
+      - name: worldbank_indicators
+      - name: worldbank_countries
+      - name: atlas_anchors
+        description: RIPE Atlas anchors.
+      - name: atlas_mesh_measurements
+        description: The IPv4 anchoring-mesh ping measurement for each live anchor.
+      - name: atlas_pings
+        description: Mesh ping results from African source anchors, 12:00 to 13:00 UTC on seven days.

@@ -1,0 +1,34 @@
+version: 2
+models:
+  - name: mart_country_infrastructure
+    columns:
+      - name: iso2
+        data_tests: [unique, not_null]
+    data_tests:
+      - row_count_at_least: {arguments: {minimum: 55}}
+  - name: mart_continent_summary
+    columns:
+      - name: continent
+        data_tests: [unique, not_null]
+  - name: mart_cloud_prices
+    data_tests:
+      - unique_combination: {arguments: {columns: [provider, region, metric]}}
+    columns:
+      - name: usd
+        data_tests: [not_null, {expression_is_true: {arguments: {expression: "usd > 0"}}}]
+  - name: mart_listing_growth
+    data_tests:
+      - unique_combination: {arguments: {columns: [kind, continent, listed_year]}}
+  - name: mart_latency_pairs
+    data_tests:
+      - unique_combination: {arguments: {columns: [source_anchor_id, target_anchor_id]}}
+  - name: mart_latency_country
+    data_tests:
+      - unique_combination: {arguments: {columns: [source_country, target]}}
+  - name: mart_african_routing
+    data_tests:
+      - unique_combination: {arguments: {columns: [source_country, target_country]}}
+  - name: mart_checks
+    columns:
+      - name: status
+        data_tests: [{accepted_values: {arguments: {values: [pass, explained]}}}]

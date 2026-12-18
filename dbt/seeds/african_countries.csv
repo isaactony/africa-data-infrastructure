@@ -1,0 +1,56 @@
+iso2,iso3,country,african_union_region
+DZ,DZA,Algeria,North
+EG,EGY,Egypt,North
+LY,LBY,Libya,North
+MR,MRT,Mauritania,North
+MA,MAR,Morocco,North
+TN,TUN,Tunisia,North
+EH,ESH,Western Sahara,North
+BJ,BEN,Benin,West
+BF,BFA,Burkina Faso,West
+CV,CPV,Cabo Verde,West
+CI,CIV,Cote d'Ivoire,West
+GM,GMB,Gambia,West
+GH,GHA,Ghana,West
+GN,GIN,Guinea,West
+GW,GNB,Guinea-Bissau,West
+LR,LBR,Liberia,West
+ML,MLI,Mali,West
+NE,NER,Niger,West
+NG,NGA,Nigeria,West
+SN,SEN,Senegal,West
+SL,SLE,Sierra Leone,West
+TG,TGO,Togo,West
+BI,BDI,Burundi,Central
+CM,CMR,Cameroon,Central
+CF,CAF,Central African Republic,Central
+TD,TCD,Chad,Central
+CG,COG,Congo,Central
+CD,COD,DR Congo,Central
+GQ,GNQ,Equatorial Guinea,Central
+GA,GAB,Gabon,Central
+ST,STP,Sao Tome and Principe,Central
+KM,COM,Comoros,East
+DJ,DJI,Djibouti,East
+ER,ERI,Eritrea,East
+ET,ETH,Ethiopia,East
+KE,KEN,Kenya,East
+MG,MDG,Madagascar,East
+MU,MUS,Mauritius,East
+RW,RWA,Rwanda,East
+SC,SYC,Seychelles,East
+SO,SOM,Somalia,East
+SS,SSD,South Sudan,East
+SD,SDN,Sudan,East
+TZ,TZA,Tanzania,East
+UG,UGA,Uganda,East
+AO,AGO,Angola,Southern
+BW,BWA,Botswana,Southern
+SZ,SWZ,Eswatini,Southern
+LS,LSO,Lesotho,Southern
+MW,MWI,Malawi,Southern
+MZ,MOZ,Mozambique,Southern
+NA,NAM,Namibia,Southern
+ZA,ZAF,South Africa,Southern
+ZM,ZMB,Zambia,Southern
+ZW,ZWE,Zimbabwe,Southern

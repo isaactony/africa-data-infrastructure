@@ -1,0 +1,17 @@
+name: infra
+version: "1.0.0"
+profile: infra
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+vars:
+  sample_first_day: "2026-12-10"   # first of the seven days of RIPE Atlas pings
+  via_hub_ratio: 0.9                # a pair whose direct RTT is at least this share of the best path via a hub is treated as routed through it
+models:
+  infra:
+    staging: {+materialized: view, +schema: staging}
+    marts: {+materialized: table, +schema: marts}
+seeds:
+  infra:
+    +schema: reference

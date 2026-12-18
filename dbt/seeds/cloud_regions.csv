@@ -1,0 +1,218 @@
+provider,region,continent,country,city,restricted
+aws,af-south-1,Africa,ZA,Cape Town,false
+aws,ap-east-1,Asia-Pacific,,,false
+aws,ap-east-2,Asia-Pacific,,,false
+aws,ap-northeast-1,Asia-Pacific,,,false
+aws,ap-northeast-2,Asia-Pacific,,,false
+aws,ap-northeast-3,Asia-Pacific,,,false
+aws,ap-south-1,Asia-Pacific,,,false
+aws,ap-south-2,Asia-Pacific,,,false
+aws,ap-southeast-1,Asia-Pacific,,,false
+aws,ap-southeast-2,Asia-Pacific,,,false
+aws,ap-southeast-3,Asia-Pacific,,,false
+aws,ap-southeast-4,Asia-Pacific,,,false
+aws,ap-southeast-5,Asia-Pacific,,,false
+aws,ap-southeast-6,Asia-Pacific,,,false
+aws,ap-southeast-7,Asia-Pacific,,,false
+aws,ca-central-1,North America,,,false
+aws,ca-west-1,North America,,,false
+aws,cn-north-1,Asia-Pacific,,,true
+aws,cn-northwest-1,Asia-Pacific,,,true
+aws,eu-central-1,Europe,,,false
+aws,eu-central-2,Europe,,,false
+aws,eu-north-1,Europe,,,false
+aws,eu-south-1,Europe,,,false
+aws,eu-south-2,Europe,,,false
+aws,eu-west-1,Europe,,,false
+aws,eu-west-2,Europe,,,false
+aws,eu-west-3,Europe,,,false
+aws,eusc-de-east-1,Europe,,,true
+aws,il-central-1,Middle East,,,false
+aws,me-central-1,Middle East,,,false
+aws,me-south-1,Middle East,,,false
+aws,me-west-1,Middle East,,,false
+aws,mx-central-1,North America,,,false
+aws,sa-east-1,South America,,,false
+aws,sa-west-1,South America,,,false
+aws,us-east-1,North America,,,false
+aws,us-east-2,North America,,,false
+aws,us-gov-east-1,North America,,,true
+aws,us-gov-west-1,North America,,,true
+aws,us-south-1,North America,,,false
+aws,us-west-1,North America,,,false
+aws,us-west-2,North America,,,false
+gcp,africa-south1,Africa,ZA,Johannesburg,false
+gcp,asia-east1,Asia-Pacific,,,false
+gcp,asia-east2,Asia-Pacific,,,false
+gcp,asia-northeast1,Asia-Pacific,,,false
+gcp,asia-northeast2,Asia-Pacific,,,false
+gcp,asia-northeast3,Asia-Pacific,,,false
+gcp,asia-south1,Asia-Pacific,,,false
+gcp,asia-south2,Asia-Pacific,,,false
+gcp,asia-southeast1,Asia-Pacific,,,false
+gcp,asia-southeast2,Asia-Pacific,,,false
+gcp,asia-southeast3,Asia-Pacific,,,false
+gcp,australia-southeast1,Asia-Pacific,,,false
+gcp,australia-southeast2,Asia-Pacific,,,false
+gcp,europe-central2,Europe,,,false
+gcp,europe-north1,Europe,,,false
+gcp,europe-north2,Europe,,,false
+gcp,europe-southwest1,Europe,,,false
+gcp,europe-west1,Europe,,,false
+gcp,europe-west10,Europe,,,false
+gcp,europe-west12,Europe,,,false
+gcp,europe-west15,Europe,,,false
+gcp,europe-west2,Europe,,,false
+gcp,europe-west3,Europe,,,false
+gcp,europe-west4,Europe,,,false
+gcp,europe-west6,Europe,,,false
+gcp,europe-west8,Europe,,,false
+gcp,europe-west9,Europe,,,false
+gcp,me-central1,Middle East,,,false
+gcp,me-central2,Middle East,,,false
+gcp,me-west1,Middle East,,,false
+gcp,northamerica-northeast1,North America,,,false
+gcp,northamerica-northeast2,North America,,,false
+gcp,northamerica-south1,North America,,,false
+gcp,southamerica-east1,South America,,,false
+gcp,southamerica-west1,South America,,,false
+gcp,us-central1,North America,,,false
+gcp,us-central2,North America,,,true
+gcp,us-east1,North America,,,false
+gcp,us-east4,North America,,,false
+gcp,us-east5,North America,,,false
+gcp,us-east7,North America,,,false
+gcp,us-south1,North America,,,false
+gcp,us-west1,North America,,,false
+gcp,us-west2,North America,,,false
+gcp,us-west3,North America,,,false
+gcp,us-west4,North America,,,false
+gcp,us-west8,North America,,,false
+oci,af-casablanca-1,Africa,MA,Casablanca,false
+oci,af-johannesburg-1,Africa,ZA,Johannesburg,false
+oci,ap-batam-1,Asia-Pacific,,,false
+oci,ap-chuncheon-1,Asia-Pacific,,,false
+oci,ap-delhi-1,Asia-Pacific,,,false
+oci,ap-hyderabad-1,Asia-Pacific,,,false
+oci,ap-kulai-1,Asia-Pacific,,,false
+oci,ap-kulai-2,Asia-Pacific,,,false
+oci,ap-melbourne-1,Asia-Pacific,,,false
+oci,ap-mumbai-1,Asia-Pacific,,,false
+oci,ap-osaka-1,Asia-Pacific,,,false
+oci,ap-seoul-1,Asia-Pacific,,,false
+oci,ap-singapore-1,Asia-Pacific,,,false
+oci,ap-singapore-2,Asia-Pacific,,,false
+oci,ap-sydney-1,Asia-Pacific,,,false
+oci,ap-tokyo-1,Asia-Pacific,,,false
+oci,ca-montreal-1,North America,,,false
+oci,ca-toronto-1,North America,,,false
+oci,eu-amsterdam-1,Europe,,,false
+oci,eu-dublin-3,Europe,,,false
+oci,eu-frankfurt-1,Europe,,,false
+oci,eu-jovanovac-1,Europe,,,false
+oci,eu-madrid-1,Europe,,,false
+oci,eu-madrid-3,Europe,,,false
+oci,eu-marseille-1,Europe,,,false
+oci,eu-milan-1,Europe,,,false
+oci,eu-paris-1,Europe,,,false
+oci,eu-stockholm-1,Europe,,,false
+oci,eu-zurich-1,Europe,,,false
+oci,il-jerusalem-1,Middle East,,,false
+oci,me-abudhabi-1,Middle East,,,false
+oci,me-dubai-1,Middle East,,,false
+oci,me-jeddah-1,Middle East,,,false
+oci,me-riyadh-1,Middle East,,,false
+oci,mx-monterrey-1,North America,,,false
+oci,mx-queretaro-1,North America,,,false
+oci,sa-bogota-1,South America,,,false
+oci,sa-riodejaneiro-2,South America,,,false
+oci,sa-santiago-1,South America,,,false
+oci,sa-saopaulo-1,South America,,,false
+oci,sa-valparaiso-1,South America,,,false
+oci,sa-vinhedo-1,South America,,,false
+oci,uk-cardiff-1,Europe,,,false
+oci,uk-london-1,Europe,,,false
+oci,us-abilene-1,North America,,,false
+oci,us-ashburn-1,North America,,,false
+oci,us-boardman-1,North America,,,false
+oci,us-chicago-1,North America,,,false
+oci,us-dallas-1,North America,,,false
+oci,us-desmoines-1,North America,,,false
+oci,us-lenexa-1,North America,,,false
+oci,us-phoenix-1,North America,,,false
+oci,us-quincy-1,North America,,,false
+oci,us-saltlake-2,North America,,,false
+oci,us-sanantonio-1,North America,,,false
+oci,us-sanjose-1,North America,,,false
+oci,us-shawnee-1,North America,,,false
+azure,australiacentral,Asia-Pacific,,,false
+azure,australiacentral2,Asia-Pacific,,,false
+azure,australiaeast,Asia-Pacific,,,false
+azure,australiasoutheast,Asia-Pacific,,,false
+azure,austriaeast,Europe,,,false
+azure,belgiumcentral,Europe,,,false
+azure,brazilsouth,South America,,,false
+azure,brazilsoutheast,South America,,,false
+azure,canadacentral,North America,,,false
+azure,canadaeast,North America,,,false
+azure,centralindia,Asia-Pacific,,,false
+azure,centralus,North America,,,false
+azure,chilecentral,South America,,,false
+azure,denmarkeast,Europe,,,false
+azure,eastasia,Asia-Pacific,,,false
+azure,eastus,North America,,,false
+azure,eastus2,North America,,,false
+azure,eastus3,North America,,,false
+azure,francecentral,Europe,,,false
+azure,francesouth,Europe,,,false
+azure,germanynorth,Europe,,,false
+azure,germanywestcentral,Europe,,,false
+azure,indiasouthcentral,Asia-Pacific,,,false
+azure,indonesiacentral,Asia-Pacific,,,false
+azure,israelcentral,Middle East,,,false
+azure,israelnorthwest,Middle East,,,false
+azure,italynorth,Europe,,,false
+azure,japaneast,Asia-Pacific,,,false
+azure,japanwest,Asia-Pacific,,,false
+azure,jioindiacentral,Asia-Pacific,,,true
+azure,jioindiawest,Asia-Pacific,,,true
+azure,koreacentral,Asia-Pacific,,,false
+azure,koreasouth,Asia-Pacific,,,false
+azure,luxembourg,Europe,,,false
+azure,malaysiawest,Asia-Pacific,,,false
+azure,mexicocentral,North America,,,false
+azure,newzealandnorth,Asia-Pacific,,,false
+azure,northcentralus,North America,,,false
+azure,northeurope,Europe,,,false
+azure,norwayeast,Europe,,,false
+azure,norwaywest,Europe,,,false
+azure,perth,Asia-Pacific,,,false
+azure,polandcentral,Europe,,,false
+azure,qatarcentral,Middle East,,,false
+azure,saudiarabiaeast,Middle East,,,false
+azure,southafricanorth,Africa,ZA,Johannesburg,false
+azure,southafricawest,Africa,ZA,Cape Town,false
+azure,southcentralus,North America,,,false
+azure,southeastasia,Asia-Pacific,,,false
+azure,southeastasia3,Asia-Pacific,,,false
+azure,southindia,Asia-Pacific,,,false
+azure,spaincentral,Europe,,,false
+azure,swedencentral,Europe,,,false
+azure,swedensouth,Europe,,,false
+azure,switzerlandnorth,Europe,,,false
+azure,switzerlandwest,Europe,,,false
+azure,taiwannorth,Asia-Pacific,,,false
+azure,taiwannorthwest,Asia-Pacific,,,false
+azure,uaecentral,Middle East,,,false
+azure,uaenorth,Middle East,,,false
+azure,uksouth,Europe,,,false
+azure,ukwest,Europe,,,false
+azure,usgovarizona,North America,,,true
+azure,usgovtexas,North America,,,true
+azure,usgovvirginia,North America,,,true
+azure,westcentralus,North America,,,false
+azure,westeurope,Europe,,,false
+azure,westindia,Asia-Pacific,,,false
+azure,westus,North America,,,false
+azure,westus2,North America,,,false
+azure,westus3,North America,,,false

@@ -1,0 +1,19 @@
+provider,region,label,continent
+aws,af-south-1,Cape Town,Africa
+aws,eu-west-1,Ireland,Europe
+aws,eu-central-1,Frankfurt,Europe
+aws,eu-south-1,Milan,Europe
+aws,me-central-1,UAE,Middle East
+aws,me-south-1,Bahrain,Middle East
+aws,ap-south-1,Mumbai,Asia-Pacific
+aws,us-east-1,N. Virginia,North America
+azure,southafricanorth,Johannesburg,Africa
+azure,southafricawest,Cape Town,Africa
+azure,westeurope,Netherlands,Europe
+azure,northeurope,Ireland,Europe
+azure,germanywestcentral,Frankfurt,Europe
+azure,francecentral,Paris,Europe
+azure,uaenorth,Dubai,Middle East
+azure,qatarcentral,Doha,Middle East
+azure,centralindia,Pune,Asia-Pacific
+azure,eastus,Virginia,North America

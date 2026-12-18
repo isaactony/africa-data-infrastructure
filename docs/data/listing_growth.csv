@@ -1,0 +1,241 @@
+kind,continent,listed_year,n,cumulative
+exchanges,Africa,2010,7,7
+exchanges,Africa,2011,2,9
+exchanges,Africa,2012,5,14
+exchanges,Africa,2013,3,17
+exchanges,Africa,2014,3,20
+exchanges,Africa,2015,5,25
+exchanges,Africa,2016,4,29
+exchanges,Africa,2017,3,32
+exchanges,Africa,2018,8,40
+exchanges,Africa,2019,11,51
+exchanges,Africa,2020,6,57
+exchanges,Africa,2021,4,61
+exchanges,Africa,2022,6,67
+exchanges,Africa,2023,6,73
+exchanges,Africa,2024,4,77
+exchanges,Africa,2025,5,82
+exchanges,Africa,2026,4,86
+exchanges,Asia Pacific,2010,32,32
+exchanges,Asia Pacific,2012,7,39
+exchanges,Asia Pacific,2013,1,40
+exchanges,Asia Pacific,2014,9,49
+exchanges,Asia Pacific,2015,7,56
+exchanges,Asia Pacific,2016,9,65
+exchanges,Asia Pacific,2017,18,83
+exchanges,Asia Pacific,2018,19,102
+exchanges,Asia Pacific,2019,17,119
+exchanges,Asia Pacific,2020,30,149
+exchanges,Asia Pacific,2021,24,173
+exchanges,Asia Pacific,2022,35,208
+exchanges,Asia Pacific,2023,33,241
+exchanges,Asia Pacific,2024,24,265
+exchanges,Asia Pacific,2025,30,295
+exchanges,Asia Pacific,2026,39,334
+exchanges,Australia,2010,6,6
+exchanges,Australia,2011,1,7
+exchanges,Australia,2012,1,8
+exchanges,Australia,2013,5,13
+exchanges,Australia,2014,2,15
+exchanges,Australia,2015,1,16
+exchanges,Australia,2016,1,17
+exchanges,Australia,2019,8,25
+exchanges,Australia,2021,9,34
+exchanges,Australia,2022,5,39
+exchanges,Australia,2023,1,40
+exchanges,Australia,2024,1,41
+exchanges,Australia,2025,1,42
+exchanges,Australia,2026,1,43
+exchanges,Europe,2010,90,90
+exchanges,Europe,2011,13,103
+exchanges,Europe,2012,6,109
+exchanges,Europe,2013,10,119
+exchanges,Europe,2014,8,127
+exchanges,Europe,2015,19,146
+exchanges,Europe,2016,20,166
+exchanges,Europe,2017,27,193
+exchanges,Europe,2018,10,203
+exchanges,Europe,2019,23,226
+exchanges,Europe,2020,40,266
+exchanges,Europe,2021,21,287
+exchanges,Europe,2022,44,331
+exchanges,Europe,2023,23,354
+exchanges,Europe,2024,28,382
+exchanges,Europe,2025,26,408
+exchanges,Europe,2026,35,443
+exchanges,Middle East,2010,1,1
+exchanges,Middle East,2012,1,2
+exchanges,Middle East,2014,2,4
+exchanges,Middle East,2016,1,5
+exchanges,Middle East,2017,1,6
+exchanges,Middle East,2018,2,8
+exchanges,Middle East,2019,2,10
+exchanges,Middle East,2020,4,14
+exchanges,Middle East,2021,2,16
+exchanges,Middle East,2022,1,17
+exchanges,Middle East,2023,2,19
+exchanges,Middle East,2024,3,22
+exchanges,Middle East,2025,5,27
+exchanges,Middle East,2026,2,29
+exchanges,North America,2010,39,39
+exchanges,North America,2011,5,44
+exchanges,North America,2012,5,49
+exchanges,North America,2013,10,59
+exchanges,North America,2014,10,69
+exchanges,North America,2015,12,81
+exchanges,North America,2016,8,89
+exchanges,North America,2017,9,98
+exchanges,North America,2018,15,113
+exchanges,North America,2019,13,126
+exchanges,North America,2020,26,152
+exchanges,North America,2021,14,166
+exchanges,North America,2022,25,191
+exchanges,North America,2023,16,207
+exchanges,North America,2024,31,238
+exchanges,North America,2025,19,257
+exchanges,North America,2026,17,274
+exchanges,Other,2010,1,1
+exchanges,South America,2010,12,12
+exchanges,South America,2012,5,17
+exchanges,South America,2013,10,27
+exchanges,South America,2014,4,31
+exchanges,South America,2015,4,35
+exchanges,South America,2016,3,38
+exchanges,South America,2017,8,46
+exchanges,South America,2018,6,52
+exchanges,South America,2019,3,55
+exchanges,South America,2020,6,61
+exchanges,South America,2021,7,68
+exchanges,South America,2022,19,87
+exchanges,South America,2023,9,96
+exchanges,South America,2024,11,107
+exchanges,South America,2025,11,118
+exchanges,South America,2026,6,124
+facilities,Africa,2010,3,3
+facilities,Africa,2011,1,4
+facilities,Africa,2012,5,9
+facilities,Africa,2013,3,12
+facilities,Africa,2014,9,21
+facilities,Africa,2015,4,25
+facilities,Africa,2016,9,34
+facilities,Africa,2017,15,49
+facilities,Africa,2018,17,66
+facilities,Africa,2019,18,84
+facilities,Africa,2020,15,99
+facilities,Africa,2021,19,118
+facilities,Africa,2022,23,141
+facilities,Africa,2023,22,163
+facilities,Africa,2024,12,175
+facilities,Africa,2025,8,183
+facilities,Africa,2026,6,189
+facilities,Asia Pacific,2010,42,42
+facilities,Asia Pacific,2011,17,59
+facilities,Asia Pacific,2012,19,78
+facilities,Asia Pacific,2013,13,91
+facilities,Asia Pacific,2014,31,122
+facilities,Asia Pacific,2015,45,167
+facilities,Asia Pacific,2016,51,218
+facilities,Asia Pacific,2017,56,274
+facilities,Asia Pacific,2018,62,336
+facilities,Asia Pacific,2019,117,453
+facilities,Asia Pacific,2020,103,556
+facilities,Asia Pacific,2021,90,646
+facilities,Asia Pacific,2022,181,827
+facilities,Asia Pacific,2023,114,941
+facilities,Asia Pacific,2024,91,1032
+facilities,Asia Pacific,2025,60,1092
+facilities,Asia Pacific,2026,54,1146
+facilities,Australia,2010,24,24
+facilities,Australia,2011,1,25
+facilities,Australia,2012,8,33
+facilities,Australia,2013,8,41
+facilities,Australia,2014,6,47
+facilities,Australia,2015,5,52
+facilities,Australia,2016,6,58
+facilities,Australia,2017,12,70
+facilities,Australia,2018,11,81
+facilities,Australia,2019,10,91
+facilities,Australia,2020,10,101
+facilities,Australia,2021,7,108
+facilities,Australia,2022,30,138
+facilities,Australia,2023,3,141
+facilities,Australia,2024,11,152
+facilities,Australia,2025,4,156
+facilities,Australia,2026,2,158
+facilities,Europe,2010,383,383
+facilities,Europe,2011,61,444
+facilities,Europe,2012,58,502
+facilities,Europe,2013,79,581
+facilities,Europe,2014,96,677
+facilities,Europe,2015,74,751
+facilities,Europe,2016,122,873
+facilities,Europe,2017,141,1014
+facilities,Europe,2018,125,1139
+facilities,Europe,2019,144,1283
+facilities,Europe,2020,134,1417
+facilities,Europe,2021,132,1549
+facilities,Europe,2022,148,1697
+facilities,Europe,2023,112,1809
+facilities,Europe,2024,107,1916
+facilities,Europe,2025,74,1990
+facilities,Europe,2026,40,2030
+facilities,Middle East,2010,1,1
+facilities,Middle East,2011,2,3
+facilities,Middle East,2012,4,7
+facilities,Middle East,2013,3,10
+facilities,Middle East,2015,3,13
+facilities,Middle East,2016,8,21
+facilities,Middle East,2017,2,23
+facilities,Middle East,2018,4,27
+facilities,Middle East,2019,10,37
+facilities,Middle East,2020,19,56
+facilities,Middle East,2021,9,65
+facilities,Middle East,2022,22,87
+facilities,Middle East,2023,18,105
+facilities,Middle East,2024,29,134
+facilities,Middle East,2025,5,139
+facilities,Middle East,2026,7,146
+facilities,North America,2010,178,178
+facilities,North America,2011,30,208
+facilities,North America,2012,26,234
+facilities,North America,2013,61,295
+facilities,North America,2014,85,380
+facilities,North America,2015,103,483
+facilities,North America,2016,190,673
+facilities,North America,2017,128,801
+facilities,North America,2018,113,914
+facilities,North America,2019,120,1034
+facilities,North America,2020,157,1191
+facilities,North America,2021,113,1304
+facilities,North America,2022,94,1398
+facilities,North America,2023,85,1483
+facilities,North America,2024,73,1556
+facilities,North America,2025,71,1627
+facilities,North America,2026,24,1651
+facilities,South America,2010,2,2
+facilities,South America,2011,5,7
+facilities,South America,2012,6,13
+facilities,South America,2013,11,24
+facilities,South America,2014,12,36
+facilities,South America,2015,18,54
+facilities,South America,2016,21,75
+facilities,South America,2017,29,104
+facilities,South America,2018,72,176
+facilities,South America,2019,56,232
+facilities,South America,2020,50,282
+facilities,South America,2021,34,316
+facilities,South America,2022,110,426
+facilities,South America,2023,40,466
+facilities,South America,2024,48,514
+facilities,South America,2025,26,540
+facilities,South America,2026,27,567
+facilities,,2010,5,5
+facilities,,2015,4,9
+facilities,,2016,1,10
+facilities,,2017,1,11
+facilities,,2018,4,15
+facilities,,2020,4,19
+facilities,,2022,2,21
+facilities,,2023,2,23
+facilities,,2024,1,24
+facilities,,2025,1,25

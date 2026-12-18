@@ -1,0 +1,47 @@
+provider,region,label,continent,metric,usd,vs_cheapest_europe
+aws,us-east-1,N. Virginia,North America,egress_gb,0.09,1.0
+aws,eu-west-1,Ireland,Europe,egress_gb,0.09,1.0
+aws,eu-south-1,Milan,Europe,egress_gb,0.09,1.0
+aws,eu-central-1,Frankfurt,Europe,egress_gb,0.09,1.0
+aws,ap-south-1,Mumbai,Asia-Pacific,egress_gb,0.1093,1.2144444444444444
+aws,me-central-1,UAE,Middle East,egress_gb,0.11,1.2222222222222223
+aws,me-south-1,Bahrain,Middle East,egress_gb,0.117,1.3
+aws,af-south-1,Cape Town,Africa,egress_gb,0.154,1.7111111111111112
+azure,westeurope,Netherlands,Europe,egress_gb,0.087,1.0
+azure,germanywestcentral,Frankfurt,Europe,egress_gb,0.087,1.0
+azure,eastus,Virginia,North America,egress_gb,0.087,1.0
+azure,northeurope,Ireland,Europe,egress_gb,0.087,1.0
+azure,francecentral,Paris,Europe,egress_gb,0.087,1.0
+azure,centralindia,Pune,Asia-Pacific,egress_gb,0.12,1.3793103448275863
+azure,qatarcentral,Doha,Middle East,egress_gb,0.12,1.3793103448275863
+azure,southafricanorth,Johannesburg,Africa,egress_gb,0.181,2.0804597701149428
+azure,southafricawest,Cape Town,Africa,egress_gb,0.181,2.0804597701149428
+azure,uaenorth,Dubai,Middle East,egress_gb,0.181,2.0804597701149428
+aws,us-east-1,N. Virginia,North America,storage_gb_month,0.023,1.0
+aws,eu-west-1,Ireland,Europe,storage_gb_month,0.023,1.0
+aws,eu-south-1,Milan,Europe,storage_gb_month,0.024,1.0434782608695652
+aws,eu-central-1,Frankfurt,Europe,storage_gb_month,0.0245,1.065217391304348
+aws,me-south-1,Bahrain,Middle East,storage_gb_month,0.025,1.0869565217391306
+aws,me-central-1,UAE,Middle East,storage_gb_month,0.025,1.0869565217391306
+aws,ap-south-1,Mumbai,Asia-Pacific,storage_gb_month,0.025,1.0869565217391306
+aws,af-south-1,Cape Town,Africa,storage_gb_month,0.0274,1.191304347826087
+azure,francecentral,Paris,Europe,storage_gb_month,0.0192,1.0
+azure,germanywestcentral,Frankfurt,Europe,storage_gb_month,0.0196,1.0208333333333335
+azure,westeurope,Netherlands,Europe,storage_gb_month,0.0196,1.0208333333333335
+azure,qatarcentral,Doha,Middle East,storage_gb_month,0.02,1.0416666666666667
+azure,centralindia,Pune,Asia-Pacific,storage_gb_month,0.02,1.0416666666666667
+azure,uaenorth,Dubai,Middle East,storage_gb_month,0.020275,1.0559895833333335
+azure,eastus,Virginia,North America,storage_gb_month,0.0208,1.0833333333333335
+azure,southafricanorth,Johannesburg,Africa,storage_gb_month,0.0219,1.140625
+azure,northeurope,Ireland,Europe,storage_gb_month,0.022,1.1458333333333333
+azure,southafricawest,Cape Town,Africa,storage_gb_month,0.0274,1.4270833333333335
+azure,eastus,Virginia,North America,vm_4vcpu_16gb_month,140.16,0.897196261682243
+azure,centralindia,Pune,Asia-Pacific,vm_4vcpu_16gb_month,147.46,0.9439252336448599
+azure,northeurope,Ireland,Europe,vm_4vcpu_16gb_month,156.22,1.0
+azure,francecentral,Paris,Europe,vm_4vcpu_16gb_month,163.52,1.046728971962617
+azure,germanywestcentral,Frankfurt,Europe,vm_4vcpu_16gb_month,167.9,1.074766355140187
+azure,westeurope,Netherlands,Europe,vm_4vcpu_16gb_month,167.9,1.074766355140187
+azure,qatarcentral,Doha,Middle East,vm_4vcpu_16gb_month,171.54999999999998,1.0981308411214952
+azure,uaenorth,Dubai,Middle East,vm_4vcpu_16gb_month,171.54999999999998,1.0981308411214952
+azure,southafricanorth,Johannesburg,Africa,vm_4vcpu_16gb_month,185.42000000000002,1.1869158878504673
+azure,southafricawest,Cape Town,Africa,vm_4vcpu_16gb_month,240.9,1.5420560747663552

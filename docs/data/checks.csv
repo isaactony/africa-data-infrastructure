@@ -1,0 +1,15 @@
+check_name,subject,observed,expected,status,note
+cloud regions in Africa,all,6,6,pass,
+exchange ports pointing at a missing exchange,all,0,0,pass,
+facilities with a country outside the seed but on the African continent,all,0,0,pass,
+price comparison cells,aws egress_gb,8,8,pass,
+price comparison cells,aws storage_gb_month,8,8,pass,
+price comparison cells,azure egress_gb,10,10,pass,
+price comparison cells,azure storage_gb_month,10,10,pass,
+price comparison cells,azure vm_4vcpu_16gb_month,10,10,pass,
+sample days with ping results,all,7,7,pass,
+African countries without World Bank internet use since 2020,all,3,0,explained,"The World Bank has no internet use figure since 2020 for Sudan or South Sudan, and no figures at all for Western Sahara."
+African source anchors with results,all,51,52,explained,Anchors that were offline in the sample hours have no results.
+African-seed facilities PeeringDB places on another continent,all,7,0,explained,PeeringDB files Egypt's 6 facilities under the Middle East and gives one South Sudan facility no continent. All of them are counted in Africa.
+exchange ports with no speed,all,1346,0,explained,Operators listed these ports with a speed of 0 (37 of them at African exchanges). They count as connections but add nothing to capacity.
+pings faster than light allows (under 1 ms per 100 km of great-circle distance),all,7,0,explained,"All are between the Nairobi anchors and one registered at Chuka, which answers in under 1 ms, so it is hosted in Nairobi. Pairs inside one country are not used in the country results."
